@@ -7,7 +7,7 @@
 | [Igor Personal Backup](https://chupakobra6.github.io/app-pages/personal-backup/) | Переносит личные файлы и проверяет восстановление | `drive.file` |
 | [StarSky Server Backup](https://chupakobra6.github.io/app-pages/server-backup/) | Сохраняет зашифрованные копии серверов и проверяет архивы | `drive.file` |
 | [Study Monitoring](https://chupakobra6.github.io/app-pages/study-monitoring/) | Собирает учебную сводку | `gmail.readonly` |
-| [Igor Media Archive](https://chupakobra6.github.io/app-pages/media-archive/) | Сохраняет материалы докладов и проверяет копии | `drive.file` |
+| [Media Archive](https://chupakobra6.github.io/app-pages/media-archive/) | Сохраняет материалы докладов и проверяет копии | `drive.file` |
 
 GitHub Pages публикует каталог `docs` из ветки `main`. Для каждого приложения есть отдельный подкаталог. Его корень – домашняя страница, `privacy.html` – политика, `terms.html` – условия. Общий стиль в `docs/style.css`. Сборка не требуется.
 
